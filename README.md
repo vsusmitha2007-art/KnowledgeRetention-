@@ -9,7 +9,9 @@
     uvicorn backend.main:app --reload  # terminal 1
     streamlit run frontend/app.py      # terminal 2
     python -m pytest                   # tests, no key needed
-
+    --
+🌐publish URL:https://mind-track-pro.ai.studio
+--
 ## Architecture
 Streamlit -> FastAPI -> retention engine and quiz generator -> Gemini
 
